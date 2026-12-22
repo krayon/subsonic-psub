@@ -512,7 +512,7 @@ class pSub(object):
                 """#
 #          _________    ___.
 #  ______ /   _____/__ _\_ |__
-#  \____ \\\_____  \|  |  \ __ \
+#  \____ \\\_____  \|  |  \ __ \\
 #  |  |_> >        \  |  / \_\ \\
 #  |   __/_______  /____/|___  /
 #  |__|          \/          \/
@@ -527,7 +527,8 @@ server:
 
     host: demo.subsonic.org
 
-    # Username and Password next
+    # Username and Password next. If your server uses encrypted passwords, the
+    # password may be your API key instead.
 
     username: username
     password: password
