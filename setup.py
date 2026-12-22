@@ -10,7 +10,8 @@ setup(
         'pyyaml',
         'packaging',
         'requests[security]',
-        'questionary',
+        'questionary>=2.0.0',    # NOTE: There is a compatibility issue with
+        'prompt_toolkit<3.0.52', # questionary <= 2.1.0 and prompt_toolkit >= 3.0.52
         "pygobject",
         "pycairo"
     ],
